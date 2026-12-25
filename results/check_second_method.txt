@@ -4,3 +4,4 @@ s=6 n=23 T=43 ex=43 f=210 count=1 time=253s
 s=7 n=21 T=39 ex=39 f=171 count=15 time=84s
 s=7 n=22 T=41 ex=41 f=190 count=36 time=210s
 s=7 n=23 T=44 ex=44 f=209 count=3 time=441s
+s=7 n=24 T=46 ex=46 f=230 count=9 time=1421s
