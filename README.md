@@ -43,7 +43,7 @@ Two programs:
 ## What was checked, and how far
 
 - Every witness in `results/` was checked directly from the definition of f(n,k) (`src/verify_witnesses.py`).
-- `ex.cpp` and `dfs.cpp` agree on the value and on the number of extremal graphs for every new value with n ≤ 23 (`results/check_second_method.txt`) and on 38 smaller cases. The values for k = 5, n = 24, 25, 26 come from `ex.cpp` alone.
+- `ex.cpp` and `dfs.cpp` agree on the value and on the number of extremal graphs for every new value with n ≤ 24 (`results/check_second_method.txt`) and on 38 smaller cases. The values for k = 5, n = 25, 26 come from `ex.cpp` alone.
 - A third generator (nauty `geng` with a brute-force PRUNE function, `src/prune.c`, `src/check_geng.py`) agrees for n ≤ 12–13 (`results/check_geng.txt`).
 - A separate Claude instance, told to refute the claims, wrote its own witness checker (all lines passed) and its own SAT optimality proofs for n ≤ 15–16 (`review/`). Larger n it only attacked with local search, which found nothing better.
 - **Optimality for n ≥ 21 rests on our own exhaustive programs.** No DRAT certificates, no Lean, no human referee.
