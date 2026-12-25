@@ -1,0 +1,6 @@
+s=6 n=21 T=38 ex=38 f=172 count=7 time=38s
+s=6 n=22 T=40 ex=40 f=191 count=18 time=97s
+s=6 n=23 T=43 ex=43 f=210 count=1 time=253s
+s=7 n=21 T=39 ex=39 f=171 count=15 time=84s
+s=7 n=22 T=41 ex=41 f=190 count=36 time=210s
+s=7 n=23 T=44 ex=44 f=209 count=3 time=441s
