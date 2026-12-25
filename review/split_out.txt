@@ -1,0 +1,15 @@
+s=6 n=12 base enumeration: 8 classes (claimed 8) 25s
+s=6 n=13 ex=22 PROVED optimal (0s)
+s=6 n=13 extremal classes: 3 (claimed 3) MATCH (1s)
+s=6 n=14 ex=24 PROVED optimal (0s)
+s=6 n=14 extremal classes: 3 (claimed 3) MATCH (3s)
+s=6 n=15 ex=25 PROVED optimal (17s)
+s=6 n=15 enumeration TIMEOUT
+s=9 n=12 base enumeration: 19 classes (claimed 19) 3s
+s=9 n=13 ex=33 PROVED optimal (1s)
+s=9 n=13 extremal classes: 47 (claimed 47) MATCH (7s)
+s=9 n=14 ex=34 PROVED optimal (5s)
+s=9 n=14 extremal classes: 127 (claimed 127) MATCH (73s)
+s=9 n=15 ex=36 PROVED optimal (6s)
+s=9 n=15 extremal classes: 2 (claimed 2) MATCH (26s)
+s=9 n=16 ex=37 PROVED optimal (127s)

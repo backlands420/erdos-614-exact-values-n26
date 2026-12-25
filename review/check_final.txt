@@ -1,0 +1,106 @@
+file s=6 lines=18 sha=c6cf2b4eaa0b
+  n= 6 k=4 subsets=      1 ex=11 f=4 cnt=1 OK
+  n= 7 k=4 subsets=      7 ex=12 f=9 cnt=3 OK
+  n= 8 k=4 subsets=     28 ex=13 f=15 cnt=7 OK
+  n= 9 k=4 subsets=     84 ex=15 f=21 cnt=2 OK
+  n=10 k=4 subsets=    210 ex=17 f=28 cnt=2 OK
+  n=11 k=4 subsets=    462 ex=18 f=37 cnt=18 OK
+  n=12 k=4 subsets=    924 ex=20 f=46 cnt=8 OK
+  n=13 k=4 subsets=   1716 ex=22 f=56 cnt=3 OK
+  n=14 k=4 subsets=   3003 ex=24 f=67 cnt=3 OK
+  n=15 k=4 subsets=   5005 ex=25 f=80 cnt=110 OK
+  n=16 k=4 subsets=   8008 ex=27 f=93 cnt=84 OK
+  n=17 k=4 subsets=  12376 ex=29 f=107 cnt=79 OK
+  n=18 k=4 subsets=  18564 ex=32 f=121 cnt=3 OK
+  n=19 k=4 subsets=  27132 ex=33 f=138 cnt=177 OK
+  n=20 k=4 subsets=  38760 ex=35 f=155 cnt=291 OK
+  n=21 k=4 subsets=  54264 ex=38 f=172 cnt=7 OK
+  n=22 k=4 subsets=  74613 ex=40 f=191 cnt=18 OK
+  n=23 k=4 subsets= 100947 ex=43 f=210 cnt=1 OK
+  n range 6..23, missing: []
+file s=7 lines=20 sha=17b5c5caa004
+  n= 7 k=5 subsets=      1 ex=16 f=5 cnt=1 OK
+  n= 8 k=5 subsets=      8 ex=17 f=11 cnt=3 OK
+  n= 9 k=5 subsets=     36 ex=18 f=18 cnt=7 OK
+  n=10 k=5 subsets=    120 ex=19 f=26 cnt=19 OK
+  n=11 k=5 subsets=    330 ex=21 f=34 cnt=2 OK
+  n=12 k=5 subsets=    792 ex=22 f=44 cnt=13 OK
+  n=13 k=5 subsets=   1716 ex=24 f=54 cnt=2 OK
+  n=14 k=5 subsets=   3432 ex=25 f=66 cnt=29 OK
+  n=15 k=5 subsets=   6435 ex=27 f=78 cnt=8 OK
+  n=16 k=5 subsets=  11440 ex=29 f=91 cnt=4 OK
+  n=17 k=5 subsets=  19448 ex=31 f=105 cnt=2 OK
+  n=18 k=5 subsets=  31824 ex=33 f=120 cnt=3 OK
+  n=19 k=5 subsets=  50388 ex=36 f=135 cnt=1 OK
+  n=20 k=5 subsets=  77520 ex=37 f=153 cnt=14 OK
+  n=21 k=5 subsets= 116280 ex=39 f=171 cnt=15 OK
+  n=22 k=5 subsets= 170544 ex=41 f=190 cnt=36 OK
+  n=23 k=5 subsets= 245157 ex=44 f=209 cnt=3 OK
+  n=24 k=5 subsets= 346104 ex=46 f=230 cnt=9 OK
+  n=25 k=5 subsets= 480700 ex=49 f=251 cnt=2 OK
+  n=26 k=5 subsets= 657800 ex=52 f=273 cnt=1 OK
+  n range 7..26, missing: []
+file s=8 lines=15 sha=328f4ef5e9d4
+  n= 8 k=6 subsets=      1 ex=22 f=6 cnt=1 OK
+  n= 9 k=6 subsets=      9 ex=23 f=13 cnt=3 OK
+  n=10 k=6 subsets=     45 ex=24 f=21 cnt=7 OK
+  n=11 k=6 subsets=    165 ex=25 f=30 cnt=19 OK
+  n=12 k=6 subsets=    495 ex=26 f=40 cnt=47 OK
+  n=13 k=6 subsets=   1287 ex=28 f=50 cnt=2 OK
+  n=14 k=6 subsets=   3003 ex=29 f=62 cnt=14 OK
+  n=15 k=6 subsets=   6435 ex=31 f=74 cnt=2 OK
+  n=16 k=6 subsets=  12870 ex=32 f=88 cnt=21 OK
+  n=17 k=6 subsets=  24310 ex=34 f=102 cnt=1 OK
+  n=18 k=6 subsets=  43758 ex=35 f=118 cnt=25 OK
+  n=19 k=6 subsets=  75582 ex=37 f=134 cnt=2 OK
+  duplicate n=19 (line 13): identical
+  n=19 k=6 subsets=  75582 ex=37 f=134 cnt=2 OK
+  n=20 k=6 subsets= 125970 ex=38 f=152 cnt=62 OK
+  n=21 k=6 subsets= 203490 ex=40 f=170 cnt=3 OK
+  n range 8..21, missing: []
+file s=9 lines=12 sha=537cd86146ad
+  n= 9 k=7 subsets=      1 ex=29 f=7 cnt=1 OK
+  n=10 k=7 subsets=     10 ex=30 f=15 cnt=3 OK
+  n=11 k=7 subsets=     55 ex=31 f=24 cnt=7 OK
+  n=12 k=7 subsets=    220 ex=32 f=34 cnt=19 OK
+  n=13 k=7 subsets=    715 ex=33 f=45 cnt=47 OK
+  n=14 k=7 subsets=   2002 ex=34 f=57 cnt=127 OK
+  n=15 k=7 subsets=   5005 ex=36 f=69 cnt=2 OK
+  n=16 k=7 subsets=  11440 ex=37 f=83 cnt=15 OK
+  n=17 k=7 subsets=  24310 ex=38 f=98 cnt=92 OK
+  duplicate n=17 (line 10): identical
+  n=17 k=7 subsets=  24310 ex=38 f=98 cnt=92 OK
+  n=18 k=7 subsets=  48620 ex=40 f=113 cnt=7 OK
+  n=19 k=7 subsets=  92378 ex=41 f=130 cnt=83 OK
+  n range 9..19, missing: []
+
+k=4 f(k+2)=4 expect 4 True
+k=4 n=6 f=4 formula=4.0 True
+k=4 f(k+3)=9 expect 9 True
+k=4 n=7 f=9 formula=9.0 True
+k=4 n=8 f=15 formula=15.0 True
+s=6 monotonicity checked up to n=23; increments: [1, 1, 1, 2, 2, 1, 2, 2, 2, 1, 2, 2, 3, 1, 2, 3, 2, 3]
+k=5 f(k+2)=5 expect 5 True
+k=5 n=7 f=5 formula=5.0 True
+k=5 f(k+3)=11 expect 11 True
+k=5 n=8 f=11 formula=11.0 True
+k=5 n=9 f=18 formula=18.0 True
+k=5 n=10 f=26 formula=26.0 True
+s=7 monotonicity checked up to n=26; increments: [1, 1, 1, 1, 2, 1, 2, 1, 2, 2, 2, 2, 3, 1, 2, 2, 3, 2, 3, 3]
+k=6 f(k+2)=6 expect 6 True
+k=6 n=8 f=6 formula=6.0 True
+k=6 f(k+3)=13 expect 13 True
+k=6 n=9 f=13 formula=13.0 True
+k=6 n=10 f=21 formula=21.0 True
+k=6 n=11 f=30 formula=30.0 True
+k=6 n=12 f=40 formula=40.0 True
+s=8 monotonicity checked up to n=21; increments: [1, 1, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2]
+k=7 f(k+2)=7 expect 7 True
+k=7 n=9 f=7 formula=7.0 True
+k=7 f(k+3)=15 expect 15 True
+k=7 n=10 f=15 formula=15.0 True
+k=7 n=11 f=24 formula=24.0 True
+k=7 n=12 f=34 formula=34.0 True
+k=7 n=13 f=45 formula=45.0 True
+k=7 n=14 f=57 formula=57.0 True
+s=9 monotonicity checked up to n=19; increments: [1, 1, 1, 1, 1, 1, 2, 1, 1, 2, 1]
